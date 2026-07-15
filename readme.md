@@ -55,3 +55,18 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 python app.py
+```
+
+The Flask server will start running on `http://localhost:5000`.
+
+### 2. Setup the Frontend
+
+Open a new terminal window, navigate to the frontend directory, install the Node dependencies, and start the development server.
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The React application will now be accessible in your browser (typically at `http://localhost:5173`).
