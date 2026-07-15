@@ -221,7 +221,7 @@ function App() {
       </main>
 
       <footer className="footer">
-        <p>Made with ❤️ using <strong>React</strong>, <strong>Flask</strong>, and <strong>Scikit-Learn</strong></p>
+        <p>Made using <strong>React</strong>, <strong>Flask</strong>, and <strong>Scikit-Learn</strong></p>
       </footer>
     </div>
   );
