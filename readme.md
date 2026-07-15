@@ -6,7 +6,7 @@ This project takes raw laptop data, processes it to extract meaningful features 
 
 ## Screenshots
 ![Home Page](screenshots/home.png)
-![Predcition](screenshots/precition.png)
+![Predcition](screenshots/prediction.png)
 
 ## Key Features
 
