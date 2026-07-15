@@ -1,0 +1,28 @@
+# Node / Frontend (Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.eslintcache
+npm-debug.log*
+
+# Python / Backend
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment Variables / Secrets
+.env
+.env.*.local
+
+# OS / Editor Tools
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
