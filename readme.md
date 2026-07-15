@@ -4,6 +4,10 @@ A full-stack machine learning application designed to predict laptop market pric
 
 This project takes raw laptop data, processes it to extract meaningful features (such as Pixels Per Inch and processor categories), trains multiple regression models, and serves the best-performing model through a React frontend and a Flask REST API.
 
+## Screenshots
+![Home Page](screenshots/home.png)
+![Predcition](screenshots/precition.png)
+
 ## Key Features
 
 * Predictive Modeling: Uses a hyperparameter-tuned Random Forest Regressor to estimate prices.
@@ -27,6 +31,8 @@ The final selected model is a Random Forest Regressor optimized using Randomized
 * R-squared Score: 0.887
 * Mean Absolute Error (MAE): 0.152 (on log-transformed prices)
 * Root Mean Squared Error (RMSE): 0.201
+
+![Model Comparision](screenshots/model_comparision.png)
 
 ## Project Structure
 
